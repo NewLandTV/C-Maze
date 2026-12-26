@@ -16,6 +16,10 @@ C언어 배우기 시작한 지 3개월 정도 되자 인터넷에서 미로 관
 
 [![Development Note p.329](https://img.youtube.com/vi/RhVDSe6HlJY/0.jpg)](https://www.youtube.com/watch?v=RhVDSe6HlJY)
 
+### Dev Note p.330
+
+[![Development Note p.330](https://img.youtube.com/vi/3Gch2IJa8kw/0.jpg)](https://www.youtube.com/watch?v=3Gch2IJa8kw)
+
 # Links(링크)
 
 * [JkhTV YouTube(장경혁tv)](https://www.youtube.com/channel/UC0lR1aYGgOhFioC3IsazUtw)
