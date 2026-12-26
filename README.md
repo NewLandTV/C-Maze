@@ -2,9 +2,19 @@
 
 C언어 배우기 시작한 지 3개월 정도 되자 인터넷에서 미로 관련 C언어 코드를 보고 한번 만들어 봄.
 
+## Videos(영상)
+
+### Dev Note p.30
+
 [![Development Note p.30](https://img.youtube.com/vi/y2-R2mT9juM/0.jpg)](https://www.youtube.com/watch?v=y2-R2mT9juM)
 
+### Dev Note p.82
+
 [![Development Note p.82](https://img.youtube.com/vi/9BzegqICSFY/0.jpg)](https://www.youtube.com/watch?v=9BzegqICSFY)
+
+### Dev Note p.329
+
+[![Development Note p.329](https://img.youtube.com/vi/RhVDSe6HlJY/0.jpg)](https://www.youtube.com/watch?v=RhVDSe6HlJY)
 
 # Links(링크)
 
